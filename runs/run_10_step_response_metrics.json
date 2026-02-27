@@ -1,0 +1,108 @@
+{
+  "metrics": [
+    {
+      "step_index": 1,
+      "t_step_s": 27.196,
+      "from_target": 1200.0,
+      "to_target": 1300.0,
+      "delta_target": 100.0,
+      "rise_time_s": 0.3324952512697692,
+      "peak_rpm": 1318.2,
+      "overshoot_pct": 1.4000000000000035,
+      "settling_time_s": null,
+      "steady_state_rpm": 1242.3,
+      "steady_state_error": 57.700000000000045
+    },
+    {
+      "step_index": 2,
+      "t_step_s": 28.996,
+      "from_target": 1300.0,
+      "to_target": 1400.0,
+      "delta_target": 100.0,
+      "rise_time_s": 0.3185939698980178,
+      "peak_rpm": 1445.4,
+      "overshoot_pct": 3.2428571428571495,
+      "settling_time_s": null,
+      "steady_state_rpm": 1353.5,
+      "steady_state_error": 46.5
+    },
+    {
+      "step_index": 3,
+      "t_step_s": 30.496,
+      "from_target": 1400.0,
+      "to_target": 1500.0,
+      "delta_target": 100.0,
+      "rise_time_s": 0.8324859307962349,
+      "peak_rpm": 1555.4,
+      "overshoot_pct": 3.6933333333333396,
+      "settling_time_s": null,
+      "steady_state_rpm": 1442.7333333333333,
+      "steady_state_error": 57.26666666666665
+    },
+    {
+      "step_index": 4,
+      "t_step_s": 32.596,
+      "from_target": 1500.0,
+      "to_target": 1600.0,
+      "delta_target": 100.0,
+      "rise_time_s": 0.3410410146598579,
+      "peak_rpm": 1630.5,
+      "overshoot_pct": 1.90625,
+      "settling_time_s": 1.1000000000000014,
+      "steady_state_rpm": 1593.2666666666667,
+      "steady_state_error": 6.7333333333333485
+    },
+    {
+      "step_index": 5,
+      "t_step_s": 33.896,
+      "from_target": 1600.0,
+      "to_target": 1700.0,
+      "delta_target": 100.0,
+      "rise_time_s": 0.31905087632355844,
+      "peak_rpm": 1731.1,
+      "overshoot_pct": 1.829411764705877,
+      "settling_time_s": 2.799999999999997,
+      "steady_state_rpm": 1663.2333333333336,
+      "steady_state_error": 36.766666666666424
+    },
+    {
+      "step_index": 6,
+      "t_step_s": 36.796,
+      "from_target": 1700.0,
+      "to_target": 1800.0,
+      "delta_target": 100.0,
+      "rise_time_s": 0.9395678092399393,
+      "peak_rpm": 1794.7,
+      "overshoot_pct": 0.0,
+      "settling_time_s": null,
+      "steady_state_rpm": 1745.1333333333332,
+      "steady_state_error": 54.86666666666679
+    },
+    {
+      "step_index": 7,
+      "t_step_s": 38.396,
+      "from_target": 1800.0,
+      "to_target": 1900.0,
+      "delta_target": 100.0,
+      "rise_time_s": 0.34494487886891534,
+      "peak_rpm": 1919.6,
+      "overshoot_pct": 1.0315789473684163,
+      "settling_time_s": null,
+      "steady_state_rpm": 1887.3,
+      "steady_state_error": 12.700000000000045
+    },
+    {
+      "step_index": 8,
+      "t_step_s": 39.696,
+      "from_target": 1900.0,
+      "to_target": 2000.0,
+      "delta_target": 100.0,
+      "rise_time_s": 0.9498651181640838,
+      "peak_rpm": 2026.5,
+      "overshoot_pct": 1.325,
+      "settling_time_s": null,
+      "steady_state_rpm": 1966.9375,
+      "steady_state_error": 33.0625
+    }
+  ]
+}
